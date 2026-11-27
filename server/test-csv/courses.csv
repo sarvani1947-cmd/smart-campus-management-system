@@ -1,0 +1,2 @@
+id,courseId,groupIds,facultyIds,weeklySessions,duration,roomTypes
+C1,DBMS,CSE_3_A,F1,3,1,LECTURE
